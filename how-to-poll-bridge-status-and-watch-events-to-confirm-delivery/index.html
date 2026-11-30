@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-GB" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Poll Bridge Status and Watch Events to Confirm Delivery</title>
+<meta name="description" content="Use both. A finalized destination-chain event proves delivery; a status API reports progress, failures and refunds that a destination watcher cannot see.">
+<link rel="canonical" href="https://cryptonewsnetwork.github.io/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#faf7f0">
+<meta name="author" content="The Crypto Front Page Desk"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Front Page">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="How to Poll Bridge Status and Watch Events to Confirm Delivery">
+<meta property="og:description" content="Use both. A finalized destination-chain event proves delivery; a status API reports progress, failures and refunds that a destination watcher cannot see.">
+<meta property="og:url" content="https://cryptonewsnetwork.github.io/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery/">
+<meta property="og:image" content="https://cryptonewsnetwork.github.io/assets/covers/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to Poll Bridge Status and Watch Events to Confirm Delivery"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Poll Bridge Status and Watch Events to Confirm Delivery">
+<meta name="twitter:description" content="Use both. A finalized destination-chain event proves delivery; a status API reports progress, failures and refunds that a destination watcher cannot see.">
+<meta property="article:published_time" content="2026-11-30T16:47:26+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Azeret+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/scb93f9a0ec.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Crypto Front Page" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cryptonewsnetwork.github.io/#org",
+      "name": "Crypto Front Page",
+      "url": "https://cryptonewsnetwork.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptonewsnetwork.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptonewsnetwork.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptonewsnetwork.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptonewsnetwork.github.io/#website",
+      "name": "Crypto Front Page",
+      "url": "https://cryptonewsnetwork.github.io/",
+      "publisher": {
+        "@id": "https://cryptonewsnetwork.github.io/#org"
+      },
+      "inLanguage": "en-GB",
+      "description": "Crypto Front Page reports news on Bitcoin, Ethereum, stablecoins, exchanges, DeFi protocols, regulation and network upgrades across the crypto industry."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptonewsnetwork.github.io/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery/#webpage",
+      "url": "https://cryptonewsnetwork.github.io/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery/",
+      "name": "How to Poll Bridge Status and Watch Events to Confirm Delivery",
+      "isPartOf": {
+        "@id": "https://cryptonewsnetwork.github.io/#website"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptonewsnetwork.github.io/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery/#article",
+      "headline": "How to Poll Bridge Status and Watch Events to Confirm Delivery",
+      "isAccessibleForFree": true,
+      "description": "Use both. A finalized destination-chain event proves delivery; a status API reports progress, failures and refunds that a destination watcher cannot see.",
+      "datePublished": "2026-11-30T16:47:26+00:00",
+      "dateModified": "2026-11-30T16:47:26+00:00",
+      "url": "https://cryptonewsnetwork.github.io/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptonewsnetwork.github.io/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery/#webpage"
+      },
+      "inLanguage": "en-GB",
+      "author": {
+        "@id": "https://cryptonewsnetwork.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptonewsnetwork.github.io/#org"
+      },
+      "wordCount": 1011,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonewsnetwork.github.io/assets/covers/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonewsnetwork.github.io/assets/covers/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonewsnetwork.github.io/assets/covers/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptonewsnetwork.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to Poll Bridge Status and Watch Events to Confirm Delivery",
+          "item": "https://cryptonewsnetwork.github.io/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="se5d0494" href="#main">Jump to content</a>
+<header class="sff2168b">
+  <div class="s5edc9cb">
+    <div class="sb7af678">
+      <a class="see8b107" href="/">Crypto Front Page</a>
+      <p class="s05fe28a">Crypto networks, markets and policy</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="sb8a55da">
+  <div class="s2370039">
+    <div class="s3d321e5 sa799cc4">
+      <h1 class="s5dae1f0 s1cab885">How to Poll Bridge Status and Watch Events to Confirm Delivery</h1>
+<p class="s2ce9566">Use both. A finalized destination-chain event proves delivery; a status API reports progress, failures and refunds that a destination watcher cannot see.</p>      <p class="s9cb68e5 sd697aad"><span class="s2782290">The Crypto Front Page Desk</span><time datetime="2026-11-30T16:47:26+00:00">Nov 30, 2026 · 16:47 UTC</time><span>6 min read</span></p>
+    </div>
+  </div>
+  <figure class="s2370039 sa12e211"><img width="1200" height="630" fetchpriority="high" class="sa6e8c2f" src="/assets/covers/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery.jpg" alt="How to Poll Bridge Status and Watch Events to Confirm Delivery"></figure>
+  <div class="s2370039 sce9d8ea">
+    <div class="s3d321e5">
+      <div class="sb383994"><p>Use both. A finalized destination-chain event proves delivery; a status API reports progress, failures and refunds that a destination watcher cannot see.</p><p>A destination log is on-chain evidence your app can verify without relying on the gateway’s account of success. The API answers a different question: what happened when delivery did not produce a destination log?</p><p>A cross-chain asset transfer can use pooled liquidity or a token mapping. For <a href="https://cbridge.finance" rel="noopener">cBridge</a> transfers, that route determines which destination contract and event your app watches.</p><h2>One Transfer ID Connects Both Confirmation Paths</h2><p>The transfer ID is the key your app needs before it starts either confirmation path. Have source and destination RPC endpoints and the relevant bridge contract addresses ready. Confirm that your backend can decode the source receipt and query destination logs; a source transaction hash alone is not the ID used to match the two chains.</p><p>The source <strong>Send</strong> event carries transferId, receiver, token, amount, dstChainId, nonce and maxSlippage. Store those values with the source transaction hash. They let you reject an unrelated destination log even when a subscription delivers it through the expected contract.</p><p>Illustrative case: a transfer row initially shows “source confirmed” with its receiver and destination chain. After confirmation, the same row keeps those details and its transfer ID; only its progress and settlement state change. That stable record gives an event watcher and an API poller one transfer to update.</p><h2>A Hybrid State Machine Handles Delivery and Refunds</h2><p>A hybrid state machine settles delivery from finalized chain evidence and handles failures through status polling. Run these steps from a confirmed source transaction:</p><ol><li><strong>Extract and persist the source ID.</strong> Decode the confirmed receipt’s Send log and save transferId with the expected route, receiver and token. Start the record as in flight. If the receipt has no matching Send log, investigate the source transaction before creating a delivery watcher; there is no confirmed transfer ID to follow.</li><li><strong>Watch the destination route.</strong> Subscribe to logs with eth_subscribe on the destination contract. Pool routes emit <strong>Relay</strong>; match its srcTransferId to the source transferId, rather than assuming the destination’s transferId field is the same key. Pegged routes emit <strong>Mint</strong> on PeggedTokenBridge; match refId. Verify the emitting address, chain and receiver as well as the ID. On reconnect, backfill missed blocks with a log query, because a live subscription depends on RPC uptime.</li><li><strong>Hold observed events until delivery is final.</strong> Record a matching log as observed, then wait for the destination chain’s configured finality rule. The <a href="https://geth.ethereum.org/docs/interacting-with-geth/rpc/pubsub" rel="nofollow noopener">removed flag</a> means a subscribed log was retracted after a reorganization; remove that observation and resume watching. A Relay accompanied by <strong>DelayedTransferAdded</strong> is another intermediate state: the transfer is held under a delay, so the receiver has not received the funds. Wait for the corresponding delay execution and its finality before showing delivered.</li><li><strong>Poll the status API while watching.</strong> Send transferId to getTransferStatus with backoff, a capped retry interval and handling for API errors or rate limits. The cBridge gateway can report waiting for State Guardian Network confirmation, waiting for fund release, TRANSFER_COMPLETED, TRANSFER_FAILED and refund states. Treat TRANSFER_COMPLETED as a prompt to find and finalize the destination evidence. Treat TRANSFER_TO_BE_REFUNDED as “refund needed,” then follow the subsequent preparation and submission states. Show “refunded” only when the API reports TRANSFER_REFUNDED.</li><li><strong>Check which settlement path completed.</strong> Show “delivered” only after the matching delivery event is finalized, or “refunded” only after the reported refund completes. A failed transfer may emit nothing on the destination chain. An event-only watcher can merely time out; it cannot tell a pending transfer from one that needs a refund. Keep TRANSFER_FAILED distinct from refund-needed and refunded states, and flag conflicting terminal evidence for investigation.</li></ol><p>The result is one transfer record with a confirmed success path and a handled failure path. Next, run a transfer that succeeds and one that enters a refund flow in a test environment; that shows whether your UI preserves the right state through reconnects, delays and settlement.</p><h2>Related Questions</h2><h3>How to Get the cBridge Transfer ID From a Send Transaction?</h3><p>Decode the confirmed source transaction receipt with the source Bridge contract’s ABI, find its Send log and read transferId. Also save the log’s receiver, token, amount and dstChainId so the destination match can be checked against the original request. If the transaction reverted or has no Send log, do not infer an ID from the transaction hash.</p><h3>What cBridge Refund Statuses Mean?</h3><p>TRANSFER_TO_BE_REFUNDED means delivery failed and a refund flow is needed. TRANSFER_REQUESTING_REFUND means the gateway is preparing it; TRANSFER_REFUND_TO_BE_CONFIRMED means the user must submit the refund transaction. TRANSFER_CONFIRMING_YOUR_REFUND means that transaction is being monitored, and TRANSFER_REFUNDED means the refund is complete. These states should produce different UI actions, rather than one generic “failed” label.</p><h3>How Many Confirmations Before Trusting a Destination Event?</h3><p>Use the destination chain’s finality policy, not a universal confirmation count. Where the RPC exposes a finalized block, compare the event’s block with it. Otherwise, configure a confirmation threshold for that chain and keep the log provisional until the threshold is met. A removed log must return the transfer to its prior in-flight or delayed state.</p><h2>Refund Actions and Message Delivery Need Separate Checks</h2><h3>How Should an App Trigger the Refund Withdrawal for a TRANSFER_TO_BE_REFUNDED Status?</h3><p>Keep polling until the API supplies the refund data and reports TRANSFER_REFUND_TO_BE_CONFIRMED. Then present the appropriate source-chain transaction for the route: a pool withdrawal uses the Bridge contract’s withdraw call with the returned withdrawal message, signatures, signers and powers. Pegged routes use their corresponding refund contract action. Ask the user to submit that transaction, track its progress, and reserve “refunded” for TRANSFER_REFUNDED.</p><h3>How Do Confirmation Methods Differ for MessageBus Messages Compared With Token Transfers?</h3><p>MessageBus confirmation follows a message ID and the destination application’s execution result, rather than a token transfer ID and a Relay or Mint delivery log. A destination transaction may show that a message reached MessageBus while the application still needs to execute or retry its handler. Define success from the application outcome the user requested, and track message failure or retry states separately from token refund states.</p></div>
+    </div>
+  </div>
+  <aside class="s2370039 s6d8a995">
+    <div class="s3d321e5 s9cfda61">
+      <h2 class="s24fad11">Related stories</h2>
+      <ul class="s17e86a8">
+<li><h3 class="s5dae1f0 s175402a"><a href="/binance-wins-bhutan-approval-for-planned-asia-hub/">Binance wins Bhutan approval for planned Asia hub</a></h3></li><li><h3 class="s5dae1f0 s175402a"><a href="/dex-routing-how-the-best-path-wins/">DEX routing: How the best path wins</a></h3></li><li><h3 class="s5dae1f0 s175402a"><a href="/nvidia-proposes-290-million-deal-in-crypto-gpu-disclosure-suit/">Nvidia proposes $290 million deal in crypto GPU disclosure suit</a></h3></li><li><h3 class="s5dae1f0 s175402a"><a href="/multisig-bridge-vs-validator-secured-bridge-judge-the-risk/">Multisig Bridge vs Validator-Secured Bridge: Judge the Risk</a></h3></li>      </ul>
+    </div>
+  </aside>
+</article>
+</main>
+
+<footer class="s7c6a81e">
+  <div class="s1805555">
+    <div class="sc1da3b2">
+      <p class="s164cbde">Crypto Front Page</p>
+      <nav class="sbcc75a4" aria-label="Site">
+        <ul>
+<li><a href="/">Front page</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">About us</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>        </ul>
+      </nav>
+    </div>
+    <p class="s71cd903">Published for information only; not financial advice.</p>
+    <p class="s2f02081">© 2026 Crypto Front Page</p>
+  </div>
+</footer>
+</body>
+</html>
