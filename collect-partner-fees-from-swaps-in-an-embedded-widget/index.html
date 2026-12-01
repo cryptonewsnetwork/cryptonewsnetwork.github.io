@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en-GB" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How integrator fees work in a swap widget: collection</title>
+<meta name="description" content="Learn how integrator partner fees work in an embedded swap widget: set basis points and a recipient, then verify the fee deduction and payout.">
+<link rel="canonical" href="https://cryptonewsnetwork.github.io/collect-partner-fees-from-swaps-in-an-embedded-widget/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#faf7f0">
+<meta name="author" content="The Crypto Front Page Desk"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Front Page">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Collect partner fees from swaps in an embedded widget">
+<meta property="og:description" content="Learn how integrator partner fees work in an embedded swap widget: set basis points and a recipient, then verify the fee deduction and payout.">
+<meta property="og:url" content="https://cryptonewsnetwork.github.io/collect-partner-fees-from-swaps-in-an-embedded-widget/">
+<meta property="og:image" content="https://cryptonewsnetwork.github.io/assets/covers/collect-partner-fees-from-swaps-in-an-embedded-widget-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Collect partner fees from swaps in an embedded widget"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Collect partner fees from swaps in an embedded widget">
+<meta name="twitter:description" content="Learn how integrator partner fees work in an embedded swap widget: set basis points and a recipient, then verify the fee deduction and payout.">
+<meta property="article:published_time" content="2026-12-01T08:41:12+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Azeret+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/scb93f9a0ec.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Crypto Front Page" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cryptonewsnetwork.github.io/#org",
+      "name": "Crypto Front Page",
+      "url": "https://cryptonewsnetwork.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptonewsnetwork.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptonewsnetwork.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptonewsnetwork.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptonewsnetwork.github.io/#website",
+      "name": "Crypto Front Page",
+      "url": "https://cryptonewsnetwork.github.io/",
+      "publisher": {
+        "@id": "https://cryptonewsnetwork.github.io/#org"
+      },
+      "inLanguage": "en-GB",
+      "description": "Crypto Front Page reports news on Bitcoin, Ethereum, stablecoins, exchanges, DeFi protocols, regulation and network upgrades across the crypto industry."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptonewsnetwork.github.io/collect-partner-fees-from-swaps-in-an-embedded-widget/#webpage",
+      "url": "https://cryptonewsnetwork.github.io/collect-partner-fees-from-swaps-in-an-embedded-widget/",
+      "name": "How integrator fees work in a swap widget: collection",
+      "isPartOf": {
+        "@id": "https://cryptonewsnetwork.github.io/#website"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptonewsnetwork.github.io/collect-partner-fees-from-swaps-in-an-embedded-widget/#article",
+      "headline": "Collect partner fees from swaps in an embedded widget",
+      "isAccessibleForFree": true,
+      "description": "Learn how integrator partner fees work in an embedded swap widget: set basis points and a recipient, then verify the fee deduction and payout.",
+      "datePublished": "2026-12-01T08:41:12+00:00",
+      "dateModified": "2026-12-01T08:41:12+00:00",
+      "url": "https://cryptonewsnetwork.github.io/collect-partner-fees-from-swaps-in-an-embedded-widget/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptonewsnetwork.github.io/collect-partner-fees-from-swaps-in-an-embedded-widget/#webpage"
+      },
+      "inLanguage": "en-GB",
+      "author": {
+        "@id": "https://cryptonewsnetwork.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptonewsnetwork.github.io/#org"
+      },
+      "wordCount": 610,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonewsnetwork.github.io/assets/covers/collect-partner-fees-from-swaps-in-an-embedded-widget-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonewsnetwork.github.io/assets/covers/collect-partner-fees-from-swaps-in-an-embedded-widget-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonewsnetwork.github.io/assets/covers/collect-partner-fees-from-swaps-in-an-embedded-widget-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptonewsnetwork.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Collect partner fees from swaps in an embedded widget",
+          "item": "https://cryptonewsnetwork.github.io/collect-partner-fees-from-swaps-in-an-embedded-widget/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="se5d0494" href="#main">Jump to content</a>
+<header class="sff2168b">
+  <div class="s5edc9cb">
+    <div class="sb7af678">
+      <a class="see8b107" href="/">Crypto Front Page</a>
+      <p class="s05fe28a">Crypto networks, markets and policy</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="sb8a55da">
+  <div class="s2370039">
+    <div class="s3d321e5 sa799cc4">
+      <h1 class="s5dae1f0 s1cab885">Collect partner fees from swaps in an embedded widget</h1>
+<p class="s2ce9566">Learn how integrator partner fees work in an embedded swap widget: set basis points and a recipient, then verify the fee deduction and payout.</p>      <p class="s9cb68e5 sd697aad"><span class="s2782290">The Crypto Front Page Desk</span><time datetime="2026-12-01T08:41:12+00:00">Dec 1, 2026 · 08:41 UTC</time><span>4 min read</span></p>
+    </div>
+  </div>
+  <figure class="s2370039 sa12e211"><img width="1200" height="630" fetchpriority="high" class="sa6e8c2f" src="/assets/covers/collect-partner-fees-from-swaps-in-an-embedded-widget.jpg" alt="Collect partner fees from swaps in an embedded widget"></figure>
+  <div class="s2370039 sce9d8ea">
+    <div class="s3d321e5">
+      <div class="sb383994"><p>A CoW Widget partnerFee lets you set a basis-point charge and recipient so you can collect a fee from each settled swap. You provide the fee settings; the widget attaches them to orders, and settlement applies the charge and sends it to your recipient.</p>
+<p>CoW Swap is a decentralized exchange interface where traders sign trade intents that solver-run batch auctions process. The idea behind <a href="https://jack-eth-hx4d6bhj47qbb1higngvc.justblogged.com/how-does-cowswap-find-best-price-my-trade-surplus" rel="noopener">coincidence of wants</a> changes the trading context: users can express what they want to trade without needing to find a direct counterparty themselves.</p>
+<p>For an integrator, the moving parts are the widget configuration, order metadata, settlement and recipient address. Together, they turn one fee setting into a deduction and payout tied to each order.</p>
+<ul>
+<li><strong>Configuration:</strong> partnerFee bps and recipient</li>
+<li><strong>Order:</strong> the fee details encoded in appData</li>
+<li><strong>Settlement:</strong> fee deducted from the trade and sent to the recipient</li>
+</ul>
+<p>The widget carries the configured fee into each order’s appData. At settlement, the protocol reads that metadata and applies the fee. The user sees the fee in the quote, and the amount they receive is reduced by it.</p>
+<h2>How the fee moves from configuration to payout</h2>
+<p>The partnerFee setting contains two values: a fee in basis points (bps) and a recipient address. Basis points express the fee as a fraction of the trade: 100 bps equals 1%.</p>
+<ol>
+<li><strong>Set the fee.</strong> Pass partnerFee with the bps amount and recipient in the widget configuration.</li>
+<li><strong>Attach it to the order.</strong> The widget encodes the fee details in appData for each order.</li>
+<li><strong>Show the quote.</strong> The fee appears in the user’s quote, reducing the amount the user receives.</li>
+<li><strong>Settle and route.</strong> The protocol reads the order metadata at settlement, deducts the fee and sends it to the configured recipient.</li>
+</ol>
+<p>Think of appData as a label traveling with a parcel: it tells settlement how the order should be handled. The label does not collect the fee on its own; the fee takes effect when the order settles.</p>
+<p>Say a user sells 10,000 USDC and the widget is configured with partnerFee {bps: 50, recipient}. Fifty basis points is 0.5%, so the fee is 50 USDC. The quote reflects that deduction, leaving 9,950 USDC worth of value for the user before any other trade effects. Once the order settles, the 50 USDC fee goes to the recipient.</p>
+<h2>Choose a recipient that can receive on every enabled chain</h2>
+<p>Use a recipient address you control on every chain the widget enables. A contract wallet such as a Safe deployed on only one chain cannot receive fees on the others. The fee setting can be correct while the payout destination still fails for a chain where that wallet is not usable.</p>
+<p>Before enabling a chain, confirm that your recipient is valid and usable there. This matters when deploying the widget across multiple chains: a single recipient value should not be assumed to represent a working wallet everywhere. Plan the address for each enabled chain, and make sure the configured recipient matches the chain where the order will settle.</p>
+<p>Two failure cases deserve attention. First, the bps value may exceed the protocol’s cap, so the fee setting cannot be applied as configured. Second, the recipient may be wrong or unusable on the chain. In either case, inspect the configured values and the relevant order metadata, then confirm the recipient’s chain support before treating the fee as collected.</p>
+<p>For an integrator using cowswap, the practical check is to trace one order from configured bps and recipient through appData to the settlement outcome. That confirms the fee shown in the quote matches the amount routed to a recipient you control. Set the recipient for every enabled chain before relying on fee collection.</p></div>
+    </div>
+  </div>
+  <aside class="s2370039 s6d8a995">
+    <div class="s3d321e5 s9cfda61">
+      <h2 class="s24fad11">Related stories</h2>
+      <ul class="s17e86a8">
+<li><h3 class="s5dae1f0 s175402a"><a href="/greed-inc-stages-10-000-bitcoin-hunt-in-wynwood/">GREED INC. stages $10,000 Bitcoin hunt in Wynwood</a></h3></li><li><h3 class="s5dae1f0 s175402a"><a href="/binance-begins-charging-eu-wallets-ahead-of-dec-31-closure/">Binance begins charging EU wallets ahead of Dec. 31 closure</a></h3></li><li><h3 class="s5dae1f0 s175402a"><a href="/how-to-poll-bridge-status-and-watch-events-to-confirm-delivery/">How to Poll Bridge Status and Watch Events to Confirm Delivery</a></h3></li><li><h3 class="s5dae1f0 s175402a"><a href="/binance-wins-bhutan-approval-for-planned-asia-hub/">Binance wins Bhutan approval for planned Asia hub</a></h3></li>      </ul>
+    </div>
+  </aside>
+</article>
+</main>
+
+<footer class="s7c6a81e">
+  <div class="s1805555">
+    <div class="sc1da3b2">
+      <p class="s164cbde">Crypto Front Page</p>
+      <nav class="sbcc75a4" aria-label="Site">
+        <ul>
+<li><a href="/">Front page</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">About us</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>        </ul>
+      </nav>
+    </div>
+    <p class="s71cd903">Published for information only; not financial advice.</p>
+    <p class="s2f02081">© 2026 Crypto Front Page</p>
+  </div>
+</footer>
+</body>
+</html>
