@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en-GB" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How do integrator fees work in a swap widget?</title>
+<meta name="description" content="Learn how a swap widget adds an integrator fee, who receives it, and how to read the quoted amount alongside gas costs.">
+<link rel="canonical" href="https://cryptonewsnetwork.github.io/how-integrator-fees-work-in-a-swap-widget/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#faf7f0">
+<meta name="author" content="The Crypto Front Page Desk"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Front Page">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="How integrator fees work in a swap widget">
+<meta property="og:description" content="Learn how a swap widget adds an integrator fee, who receives it, and how to read the quoted amount alongside gas costs.">
+<meta property="og:url" content="https://cryptonewsnetwork.github.io/how-integrator-fees-work-in-a-swap-widget/">
+<meta property="og:image" content="https://cryptonewsnetwork.github.io/assets/covers/how-integrator-fees-work-in-a-swap-widget-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How integrator fees work in a swap widget"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How integrator fees work in a swap widget">
+<meta name="twitter:description" content="Learn how a swap widget adds an integrator fee, who receives it, and how to read the quoted amount alongside gas costs.">
+<meta property="article:published_time" content="2026-12-11T05:48:08+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Azeret+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/scb93f9a0ec.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Crypto Front Page" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cryptonewsnetwork.github.io/#org",
+      "name": "Crypto Front Page",
+      "url": "https://cryptonewsnetwork.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptonewsnetwork.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptonewsnetwork.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptonewsnetwork.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptonewsnetwork.github.io/#website",
+      "name": "Crypto Front Page",
+      "url": "https://cryptonewsnetwork.github.io/",
+      "publisher": {
+        "@id": "https://cryptonewsnetwork.github.io/#org"
+      },
+      "inLanguage": "en-GB",
+      "description": "Crypto Front Page reports news on Bitcoin, Ethereum, stablecoins, exchanges, DeFi protocols, regulation and network upgrades across the crypto industry."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptonewsnetwork.github.io/how-integrator-fees-work-in-a-swap-widget/#webpage",
+      "url": "https://cryptonewsnetwork.github.io/how-integrator-fees-work-in-a-swap-widget/",
+      "name": "How do integrator fees work in a swap widget?",
+      "isPartOf": {
+        "@id": "https://cryptonewsnetwork.github.io/#website"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptonewsnetwork.github.io/how-integrator-fees-work-in-a-swap-widget/#article",
+      "headline": "How integrator fees work in a swap widget",
+      "isAccessibleForFree": true,
+      "description": "Learn how a swap widget adds an integrator fee, who receives it, and how to read the quoted amount alongside gas costs.",
+      "datePublished": "2026-12-11T05:48:08+00:00",
+      "dateModified": "2026-12-11T05:48:08+00:00",
+      "url": "https://cryptonewsnetwork.github.io/how-integrator-fees-work-in-a-swap-widget/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptonewsnetwork.github.io/how-integrator-fees-work-in-a-swap-widget/#webpage"
+      },
+      "inLanguage": "en-GB",
+      "author": {
+        "@id": "https://cryptonewsnetwork.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptonewsnetwork.github.io/#org"
+      },
+      "wordCount": 536,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonewsnetwork.github.io/assets/covers/how-integrator-fees-work-in-a-swap-widget-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonewsnetwork.github.io/assets/covers/how-integrator-fees-work-in-a-swap-widget-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonewsnetwork.github.io/assets/covers/how-integrator-fees-work-in-a-swap-widget-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptonewsnetwork.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How integrator fees work in a swap widget",
+          "item": "https://cryptonewsnetwork.github.io/how-integrator-fees-work-in-a-swap-widget/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="se5d0494" href="#main">Jump to content</a>
+<header class="sff2168b">
+  <div class="s5edc9cb">
+    <div class="sb7af678">
+      <a class="see8b107" href="/">Crypto Front Page</a>
+      <p class="s05fe28a">Crypto networks, markets and policy</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="sb8a55da">
+  <div class="s2370039">
+    <div class="s3d321e5 sa799cc4">
+      <h1 class="s5dae1f0 s1cab885">How integrator fees work in a swap widget</h1>
+<p class="s2ce9566">Learn how a swap widget adds an integrator fee, who receives it, and how to read the quoted amount alongside gas costs.</p>      <p class="s9cb68e5 sd697aad"><span class="s2782290">The Crypto Front Page Desk</span><time datetime="2026-12-11T05:48:08+00:00">Dec 11, 2026 · 05:48 UTC</time><span>3 min read</span></p>
+    </div>
+  </div>
+  <figure class="s2370039 sa12e211"><img width="1200" height="630" fetchpriority="high" class="sa6e8c2f" src="/assets/covers/how-integrator-fees-work-in-a-swap-widget.jpg" alt="How integrator fees work in a swap widget"></figure>
+  <div class="s2370039 sce9d8ea">
+    <div class="s3d321e5">
+      <div class="sb383994"><p>An integrator fee is a charge set by the app that embeds a swap widget, included in the swap request and reflected in the amount the trader receives.</p>
+<h2>The fee travels with the swap order</h2>
+<p>Imagine you open an app to swap tokens and its widget quotes 100 USDC for an amount of another token. The app can add an integrator fee to the order parameters: the instructions that tell the swap how much to charge and which address should receive the fee. At settlement, the fee is routed according to those parameters.</p>
+<p>The app provides the interface and may charge for that service. The fee is separate from the underlying token price, though it can reduce the amount delivered to you. In a <a href="https://cryptonewsnetwork.github.io/collect-partner-fees-from-swaps-in-an-embedded-widget/">CoW Swap trade through an embedded widget</a>, the fee settings still travel with the order; cowswap is the swap interface in this example, while the embedding app sets the fee.</p>
+<h2>Read the receive amount before subtracting anything</h2>
+<p>A quote’s receive amount may already include the integrator fee. In that case, subtracting the fee again counts it twice and makes the expected proceeds look too low.</p>
+<p>Suppose a widget shows a receive amount of 0.0495 ETH after a 1% integrator fee. That displayed amount is already net of the fee, so the expected token proceeds are 0.0495 ETH, before any separately paid costs. The fee is 0.0005 ETH if the pre-fee amount was 0.05 ETH. Do not subtract another 0.0005 ETH from the displayed receive amount.</p>
+<p>A different widget might show a pre-fee amount instead. If its quote says 0.05 ETH before the fee, a 1% deduction would leave 0.0495 ETH. The useful question is whether the quote’s receive amount is before or after the fee; the fee settings and quote presentation depend on the widget and its configuration.</p>
+<p>For a beginner comparing two swaps, this distinction changes which number matters. Compare the amount expected to reach your wallet after the fee, and count a fee once. CoW Swap’s order-based flow provides a concrete setting for this check: cowswap orders carry parameters that determine how the trade is settled, including any configured fee.</p>
+<h2>Gas is a separate execution cost</h2>
+<p>Network gas pays for transaction execution on the chain; an integrator fee goes to the recipient specified in the order parameters. Gas may be paid separately and varies by chain and transaction, while the integrator fee is set by the embedding app.</p>
+<p>In the example, if the widget quotes 0.0495 ETH after the fee and the transaction also requires gas, keep those costs in separate columns when estimating the trade. The receive amount describes the token output after the configured fee; gas is an additional cost to account for separately.</p>
+<h2>Who receives the fee in a swap widget?</h2>
+<p>The fee recipient named in the order parameters receives the integrator fee when settlement routes it. The app that embeds the widget may set that recipient and fee amount.</p>
+<h2>Does an integrator fee reduce the amount I receive?</h2>
+<p>Usually, yes: when the fee is taken from the swapped or received tokens, it reduces the amount delivered. The quote may already show that reduced receive amount, so read whether it is before or after the fee.</p></div>
+    </div>
+  </div>
+  <aside class="s2370039 s6d8a995">
+    <div class="s3d321e5 s9cfda61">
+      <h2 class="s24fad11">Related stories</h2>
+      <ul class="s17e86a8">
+<li><h3 class="s5dae1f0 s175402a"><a href="/how-do-you-move-usdc-from-polygon-to-ethereum-with-jumper-bridge/">How do you move USDC from Polygon to Ethereum with Jumper Bridge?</a></h3></li><li><h3 class="s5dae1f0 s175402a"><a href="/how-much-does-cbridge-cost-for-small-transfers/">How Much Does cBridge Cost for Small Transfers?</a></h3></li><li><h3 class="s5dae1f0 s175402a"><a href="/what-is-a-canonical-bridge-in-crypto-how-op-mainnet-uses-one/">What Is a Canonical Bridge in Crypto? How OP Mainnet Uses One</a></h3></li><li><h3 class="s5dae1f0 s175402a"><a href="/us-labor-department-opens-401-k-investment-safe-harbor-to-crypto/">US Labor Department opens 401(k) investment safe harbor to crypto</a></h3></li>      </ul>
+    </div>
+  </aside>
+</article>
+</main>
+
+<footer class="s7c6a81e">
+  <div class="s1805555">
+    <div class="sc1da3b2">
+      <p class="s164cbde">Crypto Front Page</p>
+      <nav class="sbcc75a4" aria-label="Site">
+        <ul>
+<li><a href="/">Front page</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">About us</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>        </ul>
+      </nav>
+    </div>
+    <p class="s71cd903">Published for information only; not financial advice.</p>
+    <p class="s2f02081">© 2026 Crypto Front Page</p>
+  </div>
+</footer>
+</body>
+</html>
